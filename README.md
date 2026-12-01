@@ -93,4 +93,4 @@ fourier-epicycle-studio/
 
 ## 📄 License
 
-MIT © [John Paul Ang](https://github.com/eternalchaos-1985)
+MIT © [John Paul Ang](https://github.com/eternalchaos1985)
